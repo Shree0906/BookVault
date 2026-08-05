@@ -13,11 +13,10 @@ import {
 
 const COOKIE_OPTIONS = {
   httpOnly: true,
-  secure: process.env.NODE_ENV === "production",
-  sameSite: "lax" as const,
+  secure: true,
+  sameSite: "none" as const,
   maxAge: 7 * 24 * 60 * 60 * 1000,
 };
-
 export const register = async (
   req: Request,
   res: Response,
@@ -84,8 +83,8 @@ export const logout = (
 ) => {
   res.clearCookie("token", {
   httpOnly: true,
-  sameSite: "lax",
-  secure: process.env.NODE_ENV === "production",
+  sameSite: "none",
+  secure: true,
 });
 
   return res.status(200).json({
