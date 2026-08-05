@@ -8,9 +8,9 @@ The application is built using **Next.js**, **Express.js**, **MongoDB Atlas**, a
 
 ## Live Demo
 
-**Frontend:** *(To be added after deployment)*
+**Frontend:** https://bookvault-1-9szv.onrender.com/
 
-**Backend API:** *(To be added after deployment)*
+**Backend API:** https://bookvault-1s4i.onrender.com
 
 ---
 
