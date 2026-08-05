@@ -13,6 +13,8 @@ export async function login(
     }
   );
 
+  localStorage.setItem("token", data.token);
+
   return data;
 }
 
@@ -30,9 +32,11 @@ export async function register(
     }
   );
 
+  localStorage.setItem("token", data.token);
+
   return data;
 }
 
-export async function logout() {
-  await apiClient.post("/auth/logout");
+export function logout() {
+  localStorage.removeItem("token");
 }
